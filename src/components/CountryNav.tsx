@@ -98,63 +98,65 @@ export const CountryNav: React.FC<CountryNavProps> = ({
       aria-label="Choose Country From DropDown"
       className="sticky top-0 z-30 bg-[#FAF8F5]/95 dark:bg-[#0B1120]/95 backdrop-blur-md border-b border-[#E2E8F0] dark:border-[#1E293B] transition-colors duration-200"
     >
-      <div className="max-w-6xl mx-auto px-4 sm:px-6 py-2.5 sm:py-3">
+      <div className="max-w-6xl mx-auto px-4 sm:px-6 py-2 md:py-3">
         <div
           ref={containerRef}
-          className="relative flex items-center justify-between gap-3"
+          className="relative flex flex-col md:flex-row md:items-center md:justify-between gap-1.5 md:gap-3"
         >
-          {/* Left: Explicit Label + Dropdown Trigger */}
-          <div className="flex items-center gap-3 flex-1 min-w-0">
-            <label
-              id={labelId}
-              htmlFor={`${listboxId}-trigger`}
-              className="hidden md:flex items-center gap-2 text-xs font-semibold text-[#475569] dark:text-[#94A3B8] whitespace-nowrap shrink-0"
-            >
-              <Globe2 className="w-4 h-4 text-[#1D4ED8] dark:text-[#60A5FA]" aria-hidden="true" />
-              <span>Choose Country From DropDown</span>
-            </label>
+          {/* Mobile Label */}
+          <div className="flex md:hidden items-center gap-1.5 text-[11px] font-semibold text-[#475569] dark:text-[#94A3B8] leading-none">
+            <Globe2 className="w-3.5 h-3.5 text-[#1D4ED8] dark:text-[#60A5FA]" aria-hidden="true" />
+            <span>Choose Country From DropDown</span>
+          </div>
 
-            <div className="relative flex-1 max-w-xl min-w-0">
-              <button
-                ref={triggerRef}
-                id={`${listboxId}-trigger`}
-                type="button"
-                aria-haspopup="listbox"
-                aria-expanded={isOpen}
-                aria-labelledby={`${labelId} ${listboxId}-trigger`}
-                onClick={() => setIsOpen((prev) => !prev)}
-                className={`group w-full flex items-center justify-between gap-3 px-3.5 py-2 sm:py-2.5 rounded-xl border text-left transition-all duration-200 ease-out min-h-[44px] cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#2563EB] active:scale-[0.995] ${
-                  isOpen
-                    ? 'bg-white dark:bg-[#111827] border-[#2563EB] dark:border-[#60A5FA] shadow-md ring-2 ring-[#2563EB]/15 dark:ring-[#60A5FA]/20'
-                    : 'bg-white dark:bg-[#111827] border-[#CBD5E1] dark:border-[#334155] hover:-translate-y-0.5 hover:border-[#2563EB] dark:hover:border-[#60A5FA] hover:shadow-sm'
-                }`}
+          <div className="flex items-center justify-between gap-2 sm:gap-3 flex-1 min-w-0">
+            {/* Left: Desktop Label + Dropdown Trigger */}
+            <div className="flex items-center gap-3 flex-1 min-w-0">
+              <label
+                id={labelId}
+                htmlFor={`${listboxId}-trigger`}
+                className="hidden md:flex items-center gap-2 text-xs font-semibold text-[#475569] dark:text-[#94A3B8] whitespace-nowrap shrink-0"
               >
-                <div className="flex items-center gap-2.5 min-w-0">
-                  <span className="font-mono tabular-nums text-xs font-semibold px-2 py-0.5 rounded-md bg-[#EFF6FF] dark:bg-[#1E3A8A]/50 text-[#1D4ED8] dark:text-[#93C5FD] border border-[#DBEAFE] dark:border-[#1E40AF] shrink-0 transition-colors duration-200 group-hover:bg-[#1D4ED8] group-hover:text-white dark:group-hover:bg-[#2563EB]">
-                    {selectedCountry.index}
-                  </span>
-                  <div className="flex items-baseline gap-2 min-w-0">
-                    <span className="text-sm sm:text-[15px] font-semibold text-[#0F172A] dark:text-[#F8FAFC] truncate transition-colors duration-200 group-hover:text-[#1D4ED8] dark:group-hover:text-[#60A5FA]">
-                      {selectedCountry.navName}
-                    </span>
-                    <span className="hidden sm:inline text-xs text-[#64748B] dark:text-[#94A3B8] truncate">
-                      · {selectedCountry.visaPathway}
-                    </span>
-                  </div>
-                </div>
+                <Globe2 className="w-4 h-4 text-[#1D4ED8] dark:text-[#60A5FA]" aria-hidden="true" />
+                <span>Choose Country From DropDown</span>
+              </label>
 
-                <div className="flex items-center gap-2 shrink-0">
-                  <span className="md:hidden text-[11px] font-medium text-[#64748B] dark:text-[#94A3B8] whitespace-nowrap">
-                    Choose Country
-                  </span>
+              <div className="relative flex-1 max-w-xl min-w-0">
+                <button
+                  ref={triggerRef}
+                  id={`${listboxId}-trigger`}
+                  type="button"
+                  aria-haspopup="listbox"
+                  aria-expanded={isOpen}
+                  aria-labelledby={`${labelId} ${listboxId}-trigger`}
+                  onClick={() => setIsOpen((prev) => !prev)}
+                  className={`group w-full flex items-center justify-between gap-2.5 px-3 sm:px-3.5 py-2 sm:py-2.5 rounded-xl border text-left transition-all duration-200 ease-out min-h-[44px] cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#2563EB] active:scale-[0.995] ${
+                    isOpen
+                      ? 'bg-white dark:bg-[#111827] border-[#2563EB] dark:border-[#60A5FA] shadow-md ring-2 ring-[#2563EB]/15 dark:ring-[#60A5FA]/20'
+                      : 'bg-white dark:bg-[#111827] border-[#CBD5E1] dark:border-[#334155] hover:-translate-y-0.5 hover:border-[#2563EB] dark:hover:border-[#60A5FA] hover:shadow-sm'
+                  }`}
+                >
+                  <div className="flex items-center gap-2.5 min-w-0">
+                    <span className="font-mono tabular-nums text-xs font-semibold px-2 py-0.5 rounded-md bg-[#EFF6FF] dark:bg-[#1E3A8A]/50 text-[#1D4ED8] dark:text-[#93C5FD] border border-[#DBEAFE] dark:border-[#1E40AF] shrink-0 transition-colors duration-200 group-hover:bg-[#1D4ED8] group-hover:text-white dark:group-hover:bg-[#2563EB]">
+                      {selectedCountry.index}
+                    </span>
+                    <div className="flex items-baseline gap-2 min-w-0">
+                      <span className="text-sm sm:text-[15px] font-semibold text-[#0F172A] dark:text-[#F8FAFC] truncate transition-colors duration-200 group-hover:text-[#1D4ED8] dark:group-hover:text-[#60A5FA]">
+                        {selectedCountry.navName}
+                      </span>
+                      <span className="hidden sm:inline text-xs text-[#64748B] dark:text-[#94A3B8] truncate">
+                        · {selectedCountry.visaPathway}
+                      </span>
+                    </div>
+                  </div>
+
                   <ChevronDown
                     aria-hidden="true"
-                    className={`w-4 h-4 text-[#475569] dark:text-[#94A3B8] transition-transform duration-200 ease-out group-hover:text-[#1D4ED8] dark:group-hover:text-[#60A5FA] ${
+                    className={`w-4 h-4 text-[#475569] dark:text-[#94A3B8] shrink-0 transition-transform duration-200 ease-out group-hover:text-[#1D4ED8] dark:group-hover:text-[#60A5FA] ${
                       isOpen ? 'rotate-180 text-[#1D4ED8] dark:text-[#60A5FA]' : ''
                     }`}
                   />
-                </div>
-              </button>
+                </button>
 
               {/* Animated Dropdown Listbox */}
               <AnimatePresence>
@@ -173,7 +175,9 @@ export const CountryNav: React.FC<CountryNavProps> = ({
                       <span className="font-semibold text-[#0F172A] dark:text-[#E2E8F0]">
                         Choose Country From DropDown
                       </span>
-                      <span className="font-mono tabular-nums">A–Z · 10 Destinations</span>
+                      <span className="font-mono tabular-nums">
+                        A–Z · {destinations.length} Countries
+                      </span>
                     </div>
 
                     <div className="max-h-[65vh] overflow-y-auto p-1.5 space-y-0.5">
@@ -252,6 +256,7 @@ export const CountryNav: React.FC<CountryNavProps> = ({
               <span className="hidden sm:inline">Next</span>
               <ChevronRight className="w-4 h-4" aria-hidden="true" />
             </button>
+          </div>
           </div>
         </div>
       </div>

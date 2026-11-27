@@ -115,7 +115,7 @@ export const CountryDetailPanel: React.FC<CountryDetailPanelProps> = ({
           <div className="space-y-2">
             <div className="flex flex-wrap items-center gap-x-2.5 gap-y-1 text-xs text-[#64748B] dark:text-[#94A3B8] font-medium">
               <span className="font-mono tabular-nums text-[#1D4ED8] dark:text-[#60A5FA] font-semibold">
-                Destination {country.index} / 10
+                Destination {country.index}
               </span>
               <span aria-hidden="true">·</span>
               <span>{country.regionLabel}</span>
@@ -145,7 +145,7 @@ export const CountryDetailPanel: React.FC<CountryDetailPanelProps> = ({
         </div>
 
         {/* 4-Column Validated Key Facts Strip */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 pt-5 pb-5 border-b border-[#E2E8F0] dark:border-[#1E293B]">
+        <div className="grid grid-cols-2 lg:grid-cols-4 gap-2.5 sm:gap-3 pt-4 pb-4 sm:pt-5 sm:pb-5 border-b border-[#E2E8F0] dark:border-[#1E293B]">
           {country.snapshot.map((metric) => (
             <button
               key={metric.label}
