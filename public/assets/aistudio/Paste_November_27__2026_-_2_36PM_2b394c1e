@@ -1,0 +1,334 @@
+Build a clean, modern, responsive single-page web application for Nepali students planning to study abroad so they can explore each country's complete requirements and decide which destination fits their profile and budget. Do NOT add extra features, calculators, filters, search bars, login/auth, or extraneous tools—keep the app focused strictly on the country quick navigation, the 5 structured requirement sections per country, and the baseline Nepal checklist.
+
+### 1. Visual Design, Theme, Typography & Interactions
+- **Aesthetic & Color Theme:** Crisp editorial daylight theme inspired by modern academic & travel guides. Use a warm off-white/alabaster canvas (`#F8FAFC` / `#FAF8F5`), pure white cards (`#FFFFFF`) with subtle `1px solid #E2E8F0` borders, deep navy/slate ink (`#0F172A` for primary text, `#475569` for secondary text), royal indigo/sapphire primary accents (`#1D4ED8` / `#2563EB`), and warm amber/teal highlights (`#D97706` / `#0F766E`) for key callouts and badges.
+- **Typography:** Load Google Fonts cleanly—use `Plus Jakarta Sans` or `Inter` for clean UI and body text, `Instrument Serif` or `Fraunces` for refined country/page headings, and `JetBrains Mono` for fees, currencies, and visa codes/thresholds. Ensure comfortable line-height (`1.65`), clear visual hierarchy, and high contrast across all elements.
+- **Hover & Click Effects:**
+  - Every country pill/button in the quick navigation bar and every section tab/accordion must have smooth `transition-all duration-200 ease-out` hover states (subtle elevation lift, border color shift, soft tinted background, and crisp focus rings).
+  - Active/selected states must clearly highlight with an active indicator (solid/tinted accent fill, crisp border, and subtle scale/shadow feedback on click).
+  - Clicking a country switches the displayed country view smoothly with a subtle fade/slide transition and scrolls/focuses cleanly without jarring jumps.
+  - Provide both **Section Tabs** (`1. Academic Qualification & Docs`, `2. Financial Docs & Requirements`, `3. Government-Issued Docs`, `4. Docs to Be Made`, `5. Process Flow & Cost`) AND an **"All 5 Sections"** toggle view (defaulting to a clear view where users can either inspect one section at a time or read all 5 sections cleanly for the selected country), plus a collapsible/accessible **"Baseline Nepal Documents"** drawer/card so students never miss shared local requirements.
+
+### 2. Layout & Quick Navigation
+- **Header:** Compact, refined header titled **"Nepal Study Abroad Compass — Top 10 Destinations"** with a brief subtitle noting the alphabetical order (A–Z) of the top 10 most applied study-abroad countries from Nepal.
+- **Country Quick Navigation Bar:** A prominent, sticky/easily accessible navigation bar listing all **10 countries in strict alphabetical order** with index numbers (`01`–`10`) and crisp hover/click feedback:
+  1. Australia
+  2. Canada
+  3. Denmark
+  4. Finland
+  5. India
+  6. Japan
+  7. South Korea
+  8. United Arab Emirates (UAE / Dubai)
+  9. United Kingdom (UK)
+  10. United States of America (USA)
+- **Main Country Content Panel:** Displays the currently selected country's title, visa/pathway badge, and its **5 exact sections** formatted with scannable cards, bullet points, and highlighted key figures/rules.
+
+### 3. Complete Data to Embed Verbatim (Do Not Omit Any Word or Detail)
+
+#### Baseline Nepal-Side Documents Common to Almost All Destinations
+Before diving into each country, nearly every application from Nepal (except India) requires these standard local documents:
+- **Government-Issued (Nepal):** Valid Nepali Machine-Readable/e-Passport (at least 6–12 months beyond intended stay), Nepali Citizenship Certificate (translated & notarized), **No Objection Certificate (NOC)** from MoEST (NPR 2,000, except India), Ward Office **Relationship Certificate** (*Nata Pramanit*), **Annual Income Verification**, and **Tax Clearance Certificate** (*Kar Chuktani*).
+- **Documents to Be Made:** Statement of Purpose (SOP) / Motivation Letter, CV/Resume, Academic Letters of Recommendation (LORs), Sponsor's Affidavit of Support, and Property Valuation Report (where required).
+
+---
+
+#### 1. Australia (Student Visa – Subclass 500)
+- **1. Academic Qualification and Documents:**
+  - **Academic level:** Completion of NEB +2 / Grade 12 (typically minimum 55%–60% or GPA 2.4+) for Bachelor's; completion of a recognized 3- or 4-year Bachelor's degree (typically 55%–60%+) for Master's.
+  - **English proficiency:** IELTS Academic (typically 6.0 overall with no band below 5.5 for Bachelor's; 6.5 overall with no band below 6.0 for Master's), PTE Academic, or TOEFL iBT as required by the CRICOS-registered provider and DHA rules.
+  - **Required academic records:** SEE/SLC mark sheet, character, and provisional/grade certificates; +2/Grade 12 transcript, provisional, character, and migration certificates; Bachelor's transcript, provisional/degree, character, and migration certificates (if applying for Master's).
+  - **Equivalency:** CDC (Curriculum Development Centre) equivalency certificate if any prior qualification was completed outside Nepal's standard board.
+- **2. Financial Documents and Requirements:**
+  - **12-month living cost floor:** **AUD 29,710** for the main applicant, plus **AUD 10,394** for a spouse/de facto partner and **AUD 4,892** per dependent child (plus AUD 13,000–13,502/year schooling if school-aged children accompany).
+  - **Tuition & travel calculation:** Must also show 12 months of unpaid tuition fees (or full tuition if the course is under 12 months) plus travel costs (~**AUD 2,500** for applicants from Nepal).
+  - **Annual income option (alternative):** Personal annual income evidence of at least **AUD 87,856** (no family members) or **AUD 102,500** (with family members).
+  - **Accepted proof:** Official bank balance certificates and transaction statements from "A"-class banks showing gradual accumulation and explained large deposits, fixed deposits, or an official education loan sanction/disbursement letter from an approved financial institution, paired with sponsor income and tax proof.
+- **3. Government-Issued Documents:**
+  - **Nepal civil & tax records:** Valid Nepali passport, Nepali Citizenship Certificate (with certified English translation), Ward Office Relationship Certificate (*Nata Pramanit*), Annual Income Verification, and Tax Clearance Certificate (*Kar Chuktani*).
+  - **MoEST NOC:** No Objection Certificate from Nepal's Ministry of Education, Science and Technology (required before remitting tuition/living funds abroad and for visa processing).
+  - **Australian immigration & health:** **Confirmation of Enrolment (CoE)** for every course on the visa application, Immigration Medical Examination via an approved panel physician in Nepal, and Police Clearance Certificate (if requested).
+- **4. Documents That Needs to Be Made:**
+  - **Genuine Student (GS) Statement:** Written responses addressing DHA's GS questions (why you chose the course/provider, value of the course to your future, your current circumstances, and why Australia over other options).
+  - **Financial & sponsorship pack:** Sponsor's Affidavit of Financial Support, proof of relationship and past support history, CA/certified property valuation report, and sponsor tax/business/employment proofs.
+  - **Health insurance:** **Overseas Student Health Cover (OSHC)** policy covering the entire intended visa duration.
+- **5. Process Flow and Cost:**
+  - **Step-by-step flow:**
+    1. Take English test (IELTS/PTE/TOEFL) and select a CRICOS-registered institution.
+    2. Submit academic and financial documents for an Offer Letter and pass the institution's GS/financial assessment.
+    3. Pay tuition deposit and OSHC to receive your **CoE**.
+    4. Apply online for Nepal's **NOC** (`noc.moest.gov.np`).
+    5. Lodge Subclass 500 visa application online via ImmiAccount and pay the visa charge.
+    6. Complete biometrics at VFS Global Kathmandu and medical exam with an approved panel doctor.
+    7. Await visa decision and book travel.
+  - **Key costs:**
+    - Subclass 500 visa fee: **AUD 2,500** (main applicant; effective 1 July 2026).
+    - Nepal NOC fee: **NPR 2,000**.
+    - VFS biometrics & medical exam: roughly **NPR 15,000–25,000** combined.
+    - Tuition & OSHC: varies by institution and course (typically AUD 18,000–35,000+/year tuition plus OSHC).
+
+---
+
+#### 2. Canada (Study Permit)
+- **1. Academic Qualification and Documents:**
+  - **Academic level:** NEB +2 / Grade 12 (typically 60%+ / GPA 2.6+) for diploma or Bachelor's programs; recognized Bachelor's degree (typically 60%–65%+) for postgraduate diplomas or Master's degrees.
+  - **English proficiency:** IELTS Academic, PTE Academic, or TOEFL iBT meeting the Designated Learning Institution (DLI) and SDS/non-SDS admission standards (commonly IELTS 6.0–6.5 overall with no band below 6.0).
+  - **Required academic records:** SEE/SLC and +2/Grade 12 transcripts, provisional, character, and migration certificates; Bachelor's transcript, provisional/degree, character, and migration certificates (for Master's/PG programs).
+- **2. Financial Documents and Requirements:**
+  - **Living cost floor (from 1 September 2026):** **CAD 23,448** for 1 person outside Quebec, **CAD 29,192** for 2 people, **CAD 35,888** for 3 people, up to **CAD 62,054** for 7 people (+CAD 6,318 for each additional family member).
+  - **Additional funds required:** Must also prove funds for **first-year tuition fees** and **round-trip transportation** for yourself and accompanying family members, plus a credible financial plan for remaining study years.
+  - **Accepted proof:** Past 6 months of bank statements showing source of funds, tuition/housing payment receipts, education loan documents, scholarship/government funding letters, sponsor employment/income/tax records, or a Canadian GIC.
+- **3. Government-Issued Documents:**
+  - **Provincial/Territorial Attestation Letter (PAL/TAL):** Mandatory attestation letter from the province/territory for most study permit applicants (verify exemptions for specific levels/categories on IRCC).
+  - **Nepal civil, tax & NOC records:** Valid Nepali passport, Citizenship Certificate (translated), Ward Relationship Certificate, Annual Income Certificate, Tax Clearance Certificate, and Nepal MoEST **NOC**.
+  - **Medical & police:** Immigration Medical Examination (upfront or upon IRCC request) with an IRCC-approved panel physician and Police Clearance Certificate (where required).
+- **4. Documents That Needs to Be Made:**
+  - **Letter of Explanation / Study Plan:** Detailed statement explaining your academic background, why you selected the DLI and program, career prospects in Nepal, and compliance with study permit conditions.
+  - **Sponsor & asset pack:** Sponsor support letter detailing relationship, occupation, dependents, and committed amount, plus asset/net-worth valuation and English translations of all non-English/non-French documents.
+- **5. Process Flow and Cost:**
+  - **Step-by-step flow:**
+    1. Complete English test and apply to a Canadian **DLI**.
+    2. Receive Letter of Acceptance (LOA) and pay required deposit to obtain your **PAL/TAL**.
+    3. Obtain Nepal **NOC** (`noc.moest.gov.np`).
+    4. Assemble 6-month financial and sponsor proof and submit your Study Permit application online via the IRCC portal.
+    5. Pay biometrics fee, complete biometrics at VFS Global Kathmandu, and finish medical/PCC steps as instructed.
+    6. Submit passport for counterfoil/visa stamping upon approval.
+  - **Key costs:**
+    - Study permit + biometrics fees: **CAD 150** (study permit) + **CAD 85** (biometrics) = **CAD 235** (~NPR 23,500).
+    - Nepal NOC fee: **NPR 2,000**.
+    - Medical exam & VFS service charges: roughly **NPR 15,000–25,000** combined.
+    - Tuition & living funds: varies by institution and province.
+
+---
+
+#### 3. Denmark (Student Residence Permit – ST1)
+- **1. Academic Qualification and Documents:**
+  - **Academic level:** NEB +2 / Grade 12 (commonly 60%–70%+ with strict prerequisite subject alignment) for AP Degree or Bachelor's; relevant Bachelor's degree with sufficient ECTS-equivalent credits for Master's.
+  - **English proficiency:** IELTS Academic (typically 6.0–6.5), TOEFL iBT, or equivalent accepted by the Danish higher education institution.
+  - **Required academic records:** SEE and +2 transcripts/certificates; Bachelor's transcript, degree/provisional certificate, and **detailed course descriptions/syllabi** (often required by Danish universities to verify academic level and credit match).
+- **2. Financial Documents and Requirements:**
+  - **Living cost benchmark:** **DKK 7,426/month** (up to 12 months = **DKK 89,112**), unless you already have paid accommodation/board covering part of that amount.
+  - **Account ownership rule:** Under Danish Agency for International Recruitment and Integration (SIRI) rules, bank statements (issued within 30 days of submission) **must be in the applicant's own name**—relying solely on a parent's account without transferring funds to the student's account does not satisfy self-support.
+- **3. Government-Issued Documents:**
+  - **Civil & education records:** Valid Nepali passport, Birth/Relationship Certificate (translated & verified), and Nepal MoEST **NOC** (required for foreign exchange/remittance and visa file).
+  - **Police clearance:** Nepali Police Clearance Certificate if requested during assessment.
+- **4. Documents That Needs to Be Made:**
+  - **ST1 Application Form:** Completed in two parts—**Part 1** filled by the Danish educational institution and **Part 2** filled and signed by the student.
+  - **Motivation & CV:** Program-specific Motivation Letter and structured CV.
+  - **Travel/medical coverage:** Travel medical insurance covering arrival in Denmark until you receive your Danish CPR number and public health coverage.
+- **5. Process Flow and Cost:**
+  - **Step-by-step flow:**
+    1. Apply to a Danish university/academy and receive an admission offer.
+    2. Pay first-semester/annual tuition fee as instructed by the institution.
+    3. Create a **Case Order ID** on the SIRI portal and pay the SIRI permit fee.
+    4. Complete **ST1 Part 2** online and obtain **NOC** in Nepal (`noc.moest.gov.np`).
+    5. Book an appointment at **VFS Global Kathmandu** to submit supporting documents, verify passport, and record biometrics.
+    6. Receive residence permit decision and travel to Denmark.
+  - **Key costs:**
+    - SIRI residence permit fee: **DKK 3,060** (~NPR 60,000), plus VFS Global service fee.
+    - Nepal NOC fee: **NPR 2,000**.
+    - Tuition fees: varies by program/university (often DKK 45,000–135,000+/year for non-EU/EEA students).
+
+---
+
+#### 4. Finland (Residence Permit for Studies)
+- **1. Academic Qualification and Documents:**
+  - **Academic level:** NEB +2 / Grade 12 (typically 60%+ / GPA 2.5+) for Bachelor's; relevant Bachelor's degree for Master's.
+  - **Entrance & English tests:** Many Finnish universities/UAS programs require passing an online entrance exam, SAT, or interview in addition to English proficiency (IELTS Academic, PTE Academic, or TOEFL iBT).
+  - **Required academic records:** SEE and +2 transcripts and passing/character certificates; Bachelor's transcript and degree/provisional certificate (for Master's).
+- **2. Financial Documents and Requirements:**
+  - **Living cost requirement:** **EUR 800/month** (**EUR 9,600/year**) liquid in the **student's own bank account** at the time of application, **plus** unpaid first-year tuition fees (after deducting any scholarship).
+  - **Source of funds:** Recent bank statement (in the student's name) showing the funds are available and traceable to a legitimate source (such as documented family savings/transfers or sponsor income/tax records).
+- **3. Government-Issued Documents:**
+  - **Civil & NOC records:** Valid Nepali passport, Relationship/Birth Certificate, Sponsor Income & Tax Clearance certificates (to substantiate source of funds transferred to you), and Nepal MoEST **NOC**.
+  - **Attestations:** Ministry of Foreign Affairs (MOFA) / legalizations if required by your admitting university.
+- **4. Documents That Needs to Be Made:**
+  - **Private health insurance policy:** Mandatory for study residence permits in Finland—must provide **at least EUR 120,000** in medical treatment coverage if your study duration is under 2 years, or **at least EUR 40,000** if 2 years or longer, with a deductible of no more than EUR 300.
+  - **Application essays & CV:** Motivation letter/SOP and CV required during admission/permit stages.
+- **5. Process Flow and Cost:**
+  - **Step-by-step flow:**
+    1. Apply via Studyinfo.fi / university portal and complete entrance exam/interview if required.
+    2. Accept offer and pay first-year tuition (unless covered by scholarship/waiver).
+    3. Ensure **EUR 9,600+** is in your personal bank account and purchase compliant **health insurance**.
+    4. Apply for Nepal **NOC** (`noc.moest.gov.np`).
+    5. Submit residence permit application online via **Enter Finland** and pay the processing fee.
+    6. Complete identity verification/biometrics at the designated VFS/mission appointment and await the residence permit card.
+  - **Key costs:**
+    - Migri online permit fee: **EUR 600** (~NPR 89,000; paper application is higher), plus VFS fee.
+    - Health insurance: varies by coverage length and insurer (~EUR 200–400+/year).
+    - Nepal NOC fee: **NPR 2,000**.
+    - Tuition fees: varies by institution and scholarship (often EUR 7,000–20,000+/year).
+
+---
+
+#### 5. India (Open-Border Academic Admission)
+- **1. Academic Qualification and Documents:**
+  - **Academic level:** NEB +2 / Grade 12 (commonly 45%–55%+ depending on program; +2 Science with PCB and qualifying **NEET** required for MBBS/BDS); recognized Bachelor's degree (commonly 50%–55%+) for Master's.
+  - **English proficiency:** No separate IELTS/TOEFL test required for Nepali citizens.
+  - **Required academic records:** SEE/SLC and +2/Grade 12 mark sheets, character, and provisional certificates, plus **original Migration Certificate** (essential for university enrollment/registration); Bachelor's documents for Master's.
+- **2. Financial Documents and Requirements:**
+  - **Bank balance rule:** **No fixed minimum bank balance** is required for Nepali citizens applying to Indian universities.
+  - **Fee payment:** You pay admission, semester/annual tuition, and hostel/mess fees directly to the institution (or follow ICCR / Study in India scholarship rules if awarded).
+- **3. Government-Issued Documents:**
+  - **Identity & travel:** Valid Nepali Passport **or** Nepali Citizenship Certificate (both are accepted under Nepal–India open-border arrangements).
+  - **NOC status:** Generally **not required** for routine university admissions in India; obtain MoEST NOC only if transferring regulated funds through Nepali banks under NRB rules or if required by a specific regulated body.
+- **4. Documents That Needs to Be Made:**
+  - **Admission & hostel forms:** Completed university/ICCR/Study in India application forms and passport-size photographs.
+  - **Medical & equivalency (if applicable):** Medical fitness certificate required by many colleges/hostels, and equivalence verification if requested by the specific Indian university.
+- **5. Process Flow and Cost:**
+  - **Step-by-step flow:**
+    1. Shortlist UGC/AICTE/NMC-recognized universities or scholarship portals (ICCR / Study in India).
+    2. Submit academic documents and entrance exam scores (such as NEET/CUET/university tests where applicable).
+    3. Receive Offer/Admission Letter and pay initial admission/tuition fees.
+    4. Travel to India and complete physical document verification, registration, and hostel check-in.
+  - **Key costs:**
+    - Visa fee: **NPR 0** (no visa required for Nepali citizens).
+    - NOC fee: **NPR 0** for standard admissions (NPR 2,000 only if applying for an NOC).
+    - Tuition & living costs: varies widely by course and city (from budget public/state programs to private degrees and medical courses).
+
+---
+
+#### 6. Japan (Student Visa via Certificate of Eligibility – COE)
+- **1. Academic Qualification and Documents:**
+  - **Academic level:** Completion of 12 years of schooling (NEB +2 / Grade 12 pass) for Japanese language school, vocational (*Senmon*), or Bachelor's degree; Bachelor's degree for Master's.
+  - **Language requirement:** Under updated 2026 Immigration Services Agency (ISA) standards for language schools, applicants must demonstrate **A1-level Japanese** through an accepted test (such as JLPT N5, JFT-Basic A1, NAT-TEST 5Q, or equivalent listed by the school/VFS) or a recorded school interview—a 150-hour study certificate alone is no longer enough. Degree courses require higher Japanese (e.g., JLPT N2/N1) or English test scores as specified by the institution.
+  - **Required academic records:** SEE and +2 transcripts/certificates (and Bachelor's documents if applicable), translated and verified as instructed by the school.
+- **2. Financial Documents and Requirements:**
+  - **Financial capacity:** Typically requires showing **JPY 2,000,000 – 3,000,000** (~NPR 18–27 lakh) in liquid bank funds to cover first-year tuition and living expenses, with clear proof of how the funds were earned and accumulated.
+  - **Sponsor income & tax proof:** Sponsor's bank balance certificate, bank statements, occupation/business proof, and multi-year income/tax documents matching the declared income.
+- **3. Government-Issued Documents:**
+  - **Certificate of Eligibility (COE):** Applied for on your behalf by the Japanese school with Japan's ISA and issued as a digital/physical COE (valid for 3 months from issuance; entry into Japan must occur before expiry).
+  - **Nepal civil, tax & NOC records:** Valid Nepali passport (with blank visa pages), Citizenship Certificate, Ward Relationship Certificate, Birth Certificate, sponsor citizenship/tax/income documents, and Nepal MoEST **NOC** (Japan is the **only country** eligible for a standalone language-course NOC).
+- **4. Documents That Needs to Be Made:**
+  - **Study plan / Reason for Study:** Detailed essay in your own words explaining why you want to study in Japan and your post-study plan, translated into Japanese.
+  - **Guarantor & financial forms:** Sponsor's letter of financial support/guarantee, school application forms, and certified Japanese translations of required Nepali/English documents.
+  - **Visa photo:** **45 mm × 35 mm** full-face photo on a white background, taken within the last 6 months.
+- **5. Process Flow and Cost:**
+  - **Step-by-step flow:**
+    1. Pass A1/required language assessment or school interview and submit application documents to the Japanese school.
+    2. School submits your **COE** application to Japanese Immigration (typically takes 1–3 months).
+    3. Once COE is approved, pay required tuition (often 6–12 months) and obtain Nepal **NOC** (`noc.moest.gov.np`).
+    4. Submit visa application with original/valid COE and supporting documents at the **Japan Visa Application Centre (VFS Global Kathmandu)**.
+    5. Collect passport with visa (~6 working days standard processing if no extra checks) and enter Japan before COE expiry.
+  - **Key costs:**
+    - COE application to Japanese Immigration: **JPY 0** (free).
+    - Visa + VFS Global Kathmandu fee: **NPR 16,320** (NPR 13,890 visa fee + NPR 2,430 VFS fee, revised June 2026).
+    - Nepal NOC fee: **NPR 2,000**.
+    - Tuition & translations: varies by school/city (typically NPR 7–12+ lakh/year tuition plus document translation/remittance charges).
+
+---
+
+#### 7. South Korea (D-2 Degree Visa / D-4 Language Visa)
+- **1. Academic Qualification and Documents:**
+  - **Academic level:** NEB +2 / Grade 12 (commonly 55%–65%+ / GPA 2.6+) for D-4 Korean language or D-2 Bachelor's programs; Bachelor's degree (commonly 60%–65%+) for D-2 Master's programs.
+  - **Language proficiency:** IELTS (commonly 5.5–6.5) or TOPIK (commonly Level 3+) for D-2 degree tracks depending on English/Korean medium; D-4 language tracks often do not mandate a prior language score upfront, though individual universities set their own admission rules.
+  - **Required academic records:** SEE and +2 transcripts, provisional, character, and migration certificates (plus Bachelor's documents for Master's), verified through NEB/CTEVT, attested by Nepal MOFA, and **verified by the Embassy of the Republic of Korea in Nepal** (or apostilled if completed outside Nepal).
+- **2. Financial Documents and Requirements:**
+  - **Bank balance benchmark:** Typically **USD 10,000+** (~NPR 13.5–15 lakh) for D-4 language programs and **USD 20,000+** (~NPR 27–34 lakh) for D-2 degree programs, depending on university and embassy guidance.
+  - **Bank statement & hold rules:** Bank balance certificate and **6-month bank transaction statement** from an accepted bank showing clean funding sources, plus tuition payment proof / scholarship letter where applicable.
+- **3. Government-Issued Documents:**
+  - **Embassy-verified & civil documents:** Valid Nepali Machine-Readable Passport (at least 6 months validity), embassy-verified academic documents, Ward Relationship & Birth Certificates, sponsor citizenship/income/tax documents (translated into English and notarized with Nepali originals), and Nepal MoEST **NOC**.
+  - **TB medical report:** **Tuberculosis (TB) medical examination report** issued by an embassy-designated hospital in Nepal (such as Patan Hospital, Civil Service Hospital, Korea Nepal Friendship Hospital, or Sukraraj Tropical and Infectious Disease Hospital).
+- **4. Documents That Needs to Be Made:**
+  - **Study plan & sponsorship:** Study Plan / Personal Statement, Sponsor's Financial Affidavit, and notarized English translations of all Nepali civil/academic documents.
+  - **Visa form & photos:** Completed visa application form and passport-size photos (**35 mm × 45 mm**) meeting embassy specifications.
+- **5. Process Flow and Cost:**
+  - **Step-by-step flow:**
+    1. Complete required academic verifications (NEB/MOFA and Korean Embassy verification).
+    2. Apply to a South Korean university, complete any interview, pay tuition, and receive the **Certificate of Admission (COA)**.
+    3. Complete the **TB medical test** at a designated hospital and obtain Nepal **NOC** (`noc.moest.gov.np`).
+    4. Prepare 6-month financial statements and notarized translations, then submit the D-2/D-4 visa application through the designated channel/KVAC in Kathmandu.
+    5. Collect visa upon approval and apply for your Alien Registration Card (ARC) in Korea after arrival.
+  - **Key costs:**
+    - Single-entry visa + KVAC fee: **NPR 11,300** (NPR 9,300 visa fee + NPR 2,000 KVAC fee).
+    - Nepal NOC fee: **NPR 2,000**.
+    - Document verification, translations & TB medical: roughly **NPR 10,000–20,000+** depending on document count.
+    - Tuition: varies by university and program (often NPR 4–12+ lakh/year).
+
+---
+
+#### 8. United Arab Emirates / Dubai (University-Sponsored Student Residence Visa)
+- **1. Academic Qualification and Documents:**
+  - **Academic level:** NEB +2 / Grade 12 (commonly 50%–60%+) for Bachelor's; recognized Bachelor's degree (commonly 55%–60%+) for Master's.
+  - **English proficiency:** IELTS Academic (commonly 5.5–6.5) or TOEFL/EmSAT/university English test; many Dubai campuses waive external tests if prior study meets their medium-of-instruction criteria.
+  - **Required academic records:** SEE and +2 transcripts/certificates (and Bachelor's documents for Master's), attested by **Nepal MOFA and the UAE Embassy / VFS UAE Attestation Centre in Kathmandu** (plus equivalence if required by UAE authorities).
+- **2. Financial Documents and Requirements:**
+  - **Bank balance & deposits:** Lower upfront bank-balance hurdles than Western countries—typically **AED 15,000 – 30,000+** (~NPR 5.5–11 lakh) in recent bank statements if requested by the institution or immigration, alongside first tuition installment payment and a refundable visa security deposit.
+- **3. Government-Issued Documents:**
+  - **MoEST NOC & CAA accreditation rule:** Valid Nepali passport (at least 6 months validity) and Nepal MoEST **NOC**. **Crucial rule:** Nepal's Ministry of Education restricts NOCs in the UAE to institutions accredited by the federal **Commission for Academic Accreditation (CAA)**—confirm federal CAA accreditation before applying for an NOC.
+  - **UAE residency & health:** Entry Permit sponsored by the university via GDRFA/ICP, followed after arrival in Dubai by a **UAE Medical Fitness Test** and **Emirates ID** biometrics for the student residence visa.
+- **4. Documents That Needs to Be Made:**
+  - **Visa & sponsorship paperwork:** Completed university student visa sponsorship forms, passport photos (white background), UAE-valid health insurance policy, and accommodation/flight details.
+  - **Attested translations:** Certified English/Arabic translations of any documents not already in English/Arabic.
+- **5. Process Flow and Cost:**
+  - **Step-by-step flow:**
+    1. Confirm the Dubai university/college holds **CAA** accreditation and apply for admission.
+    2. Attest academic certificates via **Nepal MOFA** and **UAE Embassy / VFS Attestation** in Kathmandu.
+    3. Pay tuition deposit and visa processing/security deposit, then obtain Nepal **NOC** (`noc.moest.gov.np`).
+    4. University applies for your UAE **Entry Permit**; travel to Dubai once issued.
+    5. Complete UAE **Medical Fitness Test** and **Emirates ID** biometrics in Dubai to finalize your Student Residence Visa.
+  - **Key costs:**
+    - Nepal NOC fee: **NPR 2,000**.
+    - UAE visa, medical, Emirates ID & insurance: typically **AED 2,000 – 4,200** (~NPR 75,000–1.55 lakh), plus a refundable deposit (often AED 1,000–2,500).
+    - Tuition: varies widely by institution and degree level (often AED 25,000–120,000+/year).
+
+---
+
+#### 9. United Kingdom (UK Student Visa)
+- **1. Academic Qualification and Documents:**
+  - **Academic level:** NEB +2 / Grade 12 (commonly 60%–65%+) for Bachelor's or International Foundation Year; recognized Bachelor's degree (commonly 55%–60%+) for Master's.
+  - **English proficiency:** SELT test (such as IELTS for UKVI or PTE Academic UKVI) meeting UKVI and university thresholds, or an accepted university English assessment/MOI waiver where permitted.
+  - **Required academic records:** SEE and +2 transcripts, provisional, character, and migration certificates; Bachelor's transcript, provisional/degree, character, and migration certificates (for Master's).
+- **2. Financial Documents and Requirements:**
+  - **Maintenance (living cost) funds:** Must show **£1,529/month** for courses in London (up to 9 months = **£13,761**) or **£1,171/month** for courses outside London (up to 9 months = **£10,539**), **increasing on 30 November 2026** to **£1,570/month** (London) and **£1,203/month** (outside London), **plus** any remaining unpaid first-year tuition fees shown on your CAS.
+  - **28-day rule:** The full required amount must be held continuously for at least **28 consecutive days**, ending no more than **31 days** before the online visa application date, in an approved bank account (your own or a parent's).
+- **3. Government-Issued Documents:**
+  - **Confirmation of Acceptance for Studies (CAS):** Unique CAS reference number issued by your licensed UK Student sponsor university after you meet offer and deposit conditions.
+  - **Nepal civil, TB & NOC records:** Valid Nepali passport, **TB Test Certificate** from an IOM-approved clinic in Kathmandu (valid 6 months), Birth/Relationship Certificate (if relying on parents' bank funds), and Nepal MoEST **NOC**.
+- **4. Documents That Needs to Be Made:**
+  - **Personal statement & academic docs:** Statement of Purpose / Personal Statement, CV, and Letters of Recommendation required for admission/CAS.
+  - **Parental consent (if using parents' funds):** Signed letter from parent(s) confirming relationship and permission to use the funds for your UK studies, along with evidence of the relationship.
+- **5. Process Flow and Cost:**
+  - **Step-by-step flow:**
+    1. Complete English test and apply to a licensed UK Student sponsor institution.
+    2. Complete university pre-CAS credibility/interview checks and pay tuition deposit to receive your **CAS**.
+    3. Hold required funds for **28 consecutive days** and complete your **IOM TB test** in Kathmandu.
+    4. Obtain Nepal **NOC** (`noc.moest.gov.np`).
+    5. Submit online application on GOV.UK and pay the **Visa Application Fee** and **Immigration Health Surcharge (IHS)** upfront.
+    6. Attend your appointment at **VFS Global Kathmandu** for biometrics and document submission/scanning, then await visa decision.
+  - **Key costs:**
+    - UK Student Visa fee: **£558** (~NPR 97,000).
+    - **Immigration Health Surcharge (IHS):** **£1,035/year** for standard adult applicants (**£776/year** for applicants under 18 at application), paid upfront for the full visa duration.
+    - Nepal NOC fee: **NPR 2,000**.
+    - TB test & VFS charges: roughly **NPR 10,000–20,000+** combined.
+    - Tuition: varies by university and course (typically £12,000–25,000+/year).
+
+---
+
+#### 10. United States of America (F-1 Student Visa)
+- **1. Academic Qualification and Documents:**
+  - **Academic level:** NEB +2 / Grade 12 (commonly GPA 2.5–3.0+) for Bachelor's; 4-year Bachelor's degree (16 years of education; commonly GPA 2.75–3.0+) for Master's.
+  - **Admissions & English tests:** IELTS, TOEFL iBT, PTE Academic, or Duolingo English Test (plus SAT/ACT or GRE/GMAT where required or helpful for scholarships).
+  - **Required academic records:** SEE and +2 transcripts, provisional, character, and migration certificates; Bachelor's transcript, provisional/degree, character, and migration certificates (for Master's).
+- **2. Financial Documents and Requirements:**
+  - **1-year total cost proof:** Must demonstrate liquid funds covering at least the **first-year tuition, living expenses, and insurance** listed on your **Form I-20** (commonly USD 35,000–55,000+ unless reduced by scholarships/assistantships), plus a credible plan for subsequent years.
+  - **Accepted proof:** Official bank balance certificate and statements, scholarship/assistantship award letters, education loan sanction/disbursement letters, and sponsor income/tax/asset records.
+- **3. Government-Issued Documents:**
+  - **Form I-20:** Issued by a SEVP-certified US school after admission and financial verification (must be signed and match your passport details).
+  - **Nepal civil & NOC records:** Valid Nepali passport (generally 6+ months beyond intended stay), Citizenship Certificate, Ward Relationship Certificate, Annual Income Verification, Tax Clearance Certificate, and Nepal MoEST **NOC** (typically obtained once ready to remit/travel).
+- **4. Documents That Needs to Be Made:**
+  - **Visa & admission forms:** Completed **DS-160** online nonimmigrant visa application (including all social media accounts/handles used over the past 5 years), SOP/essays, CV, LORs, and school Financial Affidavit of Support.
+  - **Fee receipts:** **SEVIS I-901** payment receipt and **MRV** visa fee payment receipt/appointment confirmation.
+- **5. Process Flow and Cost:**
+  - **Step-by-step flow:**
+    1. Take required tests and apply to SEVP-certified US institutions.
+    2. Receive admission, submit financial documents, and get **Form I-20**.
+    3. Pay the **SEVIS I-901 fee** online (`FMJfee.com`) or via an authorized Nepali bank.
+    4. Complete **DS-160**, pay the **MRV visa fee**, and schedule your **F-1 visa interview at the U.S. Embassy in Kathmandu**.
+    5. Attend the in-person interview with Form I-20, fee receipts, and academic/financial documents; obtain Nepal **NOC** (`noc.moest.gov.np`) for tuition transfer/travel.
+  - **Key costs:**
+    - **SEVIS I-901 fee:** **USD 350** (~NPR 47,500).
+    - **MRV visa application fee:** **USD 185** (~NPR 25,000).
+    - **Visa Integrity Fee (if applicable):** Statutory minimum **USD 250** under US law—verify whether collection is active at issuance before paying.
+    - Nepal NOC fee: **NPR 2,000**.
+    - Tuition: varies widely by university and scholarships/aid.

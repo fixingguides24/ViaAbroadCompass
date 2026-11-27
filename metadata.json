@@ -1,0 +1,6 @@
+{
+  "name": "Nepal Study Abroad Compass — Top 10 Destinations",
+  "description": "An editorial study-abroad requirements guide for Nepali students covering the top 10 destinations (A–Z) with academic, financial, government-issued, prepared documents, and process & cost details.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
